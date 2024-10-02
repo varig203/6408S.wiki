@@ -1,0 +1,1 @@
+I didn't choose the team name as the programmer. The team leader chose the name "Skibidi" just for fun.
