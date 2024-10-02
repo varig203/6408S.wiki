@@ -1,0 +1,2 @@
+## Huge changes
+I decided to stop using EZ-Template and replaced it with LemLib and it works nearly perfectly. Only issue is it hasn't been tuned but I will do this either with the rest of today or tomorrow.
