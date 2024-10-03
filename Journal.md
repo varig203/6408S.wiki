@@ -13,4 +13,4 @@ I decided to stop using EZ-Template and replaced it with LemLib and it works nea
 * Port 20: Radio
 * Port 21: IMU
 ## Changes
-I am going to put the horizontal wheel tracking in today.
+I have put in a horizontal tracking wheel today
